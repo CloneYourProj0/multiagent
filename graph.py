@@ -150,7 +150,6 @@ def rout_func(state:state)->bool:
         return "other_node"
 
 
-
 builder = StateGraph(state)
 builder.add_node(SuperVisor)
 builder.add_node(other_node)
